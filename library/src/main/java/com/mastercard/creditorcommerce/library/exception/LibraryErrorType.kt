@@ -1,7 +1,7 @@
 package com.mastercard.creditorcommerce.library.exception
 
 /*
-* LibraryError errors and custom errorCode and error messages for creditor commerce library.
+* LibraryErrorType errors and custom errorCode and error messages for creditor commerce library.
 */
 internal enum class LibraryErrorType(val libraryError: LibraryError) {
 

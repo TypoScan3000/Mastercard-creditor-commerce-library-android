@@ -49,7 +49,7 @@ internal class SignatureValidator {
                     context,
                     object : LibraryCallbackListener<String> {
                         override fun success(response: String) {
-                            //Validate Signature hear
+                            //Validate Signature here
                             val publicKey = getPublicKey(response)
                             if (publicKey != null) {
                                 if (isSignatureVerified(algorithm, manifestSignedData, publicKey)) {

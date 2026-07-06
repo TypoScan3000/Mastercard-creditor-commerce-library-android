@@ -20,15 +20,15 @@ internal object CreditorCommerceLibraryAPI {
     var CreditorCommerceLibraryRepository: CreditorCommerceLibraryRepository = CreditorCommerceLibraryRepositoryImpl()
 
     /*
-    * Temporary storing data list of DSP which is goin to be used in GenerateLink & Invoke app functionality
+    * Temporary storing data list of DSP which is going to be used in GenerateLink & Invoke app functionality
     */
     private var dspList: List<DspDataResponseModel>? = null
 
     /**
-     * getDspDetails() return List of Dsp details to merchant form Url provided in parameter
+     * getDspDetails() return List of Dsp details to merchant from Url provided in parameter
      * @param context : Android context required to make API call
-     * @param dspManifestUrl: It is Manifest file URL which contain list of available DSP's
-     * @param callbackListener Library callback return Success & failure response to Merchant
+     * @param dspManifestUrl: It is Manifest file URL which contains list of available DSPs
+     * @param callbackListener Library callback returns Success & failure response to Merchant
      * @param isVerificationRequired: Boolean = true this is optional parameter for skip signing verification while fetching DSP details
      */
     fun getDspDetails(context: Context, dspManifestUrl: String, callbackListener: LibraryCallbackListener<List<DspDataResponseModel>>, isVerificationRequired: Boolean) {
@@ -69,11 +69,11 @@ internal object CreditorCommerceLibraryAPI {
     }
 
     /**
-     * generateUniversalLink() Generate parametrised universal link for selected DSP
-     * @param dspId: Id of selected DSP which universal link needs to be generate
-     * @param lifeCycleId: Payment lifecycle selected payment
+     * generateUniversalLink() Generate parameterized universal link for selected DSP
+     * @param dspId: Id of selected DSP which universal link needs to be generated
+     * @param lifeCycleId: Payment lifecycle of the selected payment
      * @param journeyType: payment journey type
-     * @param callbackListener Library callback return Success & failure response to Merchant
+     * @param callbackListener Library callback returns Success & failure response to Merchant
      */
     fun generateUniversalLink(dspId: String, lifeCycleId: String, businessType: Int, journeyType: JourneyType,
                               callbackListener: LibraryCallbackListener<String>) {
@@ -100,10 +100,10 @@ internal object CreditorCommerceLibraryAPI {
     /**
      * invokeApp() Invoke dsp app by generating universal link
      * @param context : Android context required to make API call
-     * @param dspId: Id of selected DSP which universal link needs to be generate
-     * @param lifeCycleId: Payment lifecycle selected payment
+     * @param dspId: Id of selected DSP which universal link needs to be generated
+     * @param lifeCycleId: Payment lifecycle of the selected payment
      * @param journeyType: payment journey type
-     * @param callbackListener Library callback return Success & failure response to Merchant
+     * @param callbackListener Library callback returns Success & failure response to Merchant
      */
     fun invokeApp(context: Context, dspId: String, lifeCycleId: String, businessType: Int, journeyType: JourneyType,
                   callbackListener: LibraryCallbackListener<Boolean>) {
@@ -133,13 +133,13 @@ internal object CreditorCommerceLibraryAPI {
     }
 
     /**
-     * This function build a universal link from given validated data and return the generated Universal link
-     * In order to make universal link unreadable replace key by another key and encode value to Base64
-     * @param universalLink : universal link for selected DSP's
-     * @param dspId: Id of selected DSP which universal link needs to be generate
-     * @param lifeCycleId: Payment lifecycle selected payment
+     * This function builds a universal link from given validated data and returns the generated Universal link
+     * In order to make universal link unreadable, replace key by another key and encode values to Base64
+     * @param universalLink : universal link for selected DSPs
+     * @param dspId: Id of selected DSP which universal link needs to be generated
+     * @param lifeCycleId: Payment lifecycle of the selected payment
      * @param journeyType: payment journey type
-     * @return Generated universal link in as String
+     * @return Generated universal link as String
      */
     private fun buildParametrisedUniversalLink(universalLink: String, lifeCycleId: String, businessType: Int, journeyType: JourneyType): String {
         val url = Uri.parse(universalLink).buildUpon()

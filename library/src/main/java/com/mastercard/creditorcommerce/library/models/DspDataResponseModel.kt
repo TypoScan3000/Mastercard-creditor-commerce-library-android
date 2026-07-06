@@ -1,7 +1,7 @@
 package com.mastercard.creditorcommerce.library.models
 
  /*
- * DSP details that received in Manifest data response
+ * DSP details that are received in Manifest data response
  */
  internal data class DspDataResponseModel(
     var dspName: String,

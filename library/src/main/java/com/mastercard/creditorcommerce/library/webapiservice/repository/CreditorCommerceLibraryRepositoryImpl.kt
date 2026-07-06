@@ -18,10 +18,10 @@ internal class CreditorCommerceLibraryRepositoryImpl : CreditorCommerceLibraryBa
     }
 
     /**
-     * getManifestRAWData() return List of Dsp details to merchant form Url provided in parameter
-     * @param dspManifestUrl: It is Manifest file URL which contain list of available DSP's
+     * getManifestRAWData() return List of Dsp details to merchant from Url provided in parameter
+     * @param dspManifestUrl: It is Manifest file URL which contains list of available DSPs
      * @param context : Android context required to make API call
-     * @param callbackListener Library callback return Success & failure response after validating data
+     * @param callbackListener Library callback returns Success & failure response after validating data
      * @param isVerificationRequired: Boolean = true this is optional parameter for skip signing verification while fetching DSP details
      */
     override fun getManifestRAWData(
@@ -64,7 +64,7 @@ internal class CreditorCommerceLibraryRepositoryImpl : CreditorCommerceLibraryBa
      * getSignedCertificateFromURL() return signing certificate from URL
      * @param signingCertificateURL: It is signing certificate URL
      * @param context : Android context required to make API call
-     * @param callbackListener Library callback return Success & failure response after validating data
+     * @param callbackListener Library callback returns Success & failure response after validating data
      **/
     override fun getSignedCertificateFromURL(signingCertificateURL: String, context: Context, callbackListener: LibraryCallbackListener<String>) {
         callAPI(signingCertificateURL, context, object : LibraryCallbackListener<String> {

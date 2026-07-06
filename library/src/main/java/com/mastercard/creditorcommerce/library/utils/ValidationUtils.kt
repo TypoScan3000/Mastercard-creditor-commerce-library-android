@@ -9,7 +9,7 @@ internal object ValidationUtils {
     /**
      * Validate Manifest URL
      * @param manifestURL: String dsp manifest URL which contain signed DSP details.
-     * @return Any : Return true if URL is correct if false the return LibraryError.
+     * @return Any : Return true if URL is correct if false then return LibraryError.
      */
     internal fun validateManifestURL(manifestURL: String): Any {
         if (manifestURL.isEmpty() || !URLUtil.isValidUrl(manifestURL)) {
@@ -22,12 +22,12 @@ internal object ValidationUtils {
     }
 
     /**
-     * TValidate data that required to generate universal link
-     * @param dspId: Id of selected DSP which universal link needs to be generate
-     * @param lifeCycleId: Payment lifecycle selected payment
+     * Validate data that required to generate universal link
+     * @param dspId: Id of selected DSP which universal link needs to be generated
+     * @param lifeCycleId: Payment lifecycle of the selected payment
      * @param journeyType: payment journey type
      * @param businessType: payment business type
-     * @return Return true if data is correct if false the return LibraryError.
+     * @return Return true if data is correct if false then return LibraryError.
      */
     internal fun validateUniversalLinkData(
         dspId: String,
@@ -56,7 +56,7 @@ internal object ValidationUtils {
     /**
      * Validate DSP details received in Manifest API Response
      * @param response: List of DSP received in dsp manifest data.
-     * @return Any : Return true if received dsp data is correct if false the return LibraryError.
+     * @return Any : Return true if received dsp data is correct if false then return LibraryError.
      */
     internal fun validateDspAPIResponse(response: List<DspDataResponseModel>): Any {
         if (response.isEmpty()) {

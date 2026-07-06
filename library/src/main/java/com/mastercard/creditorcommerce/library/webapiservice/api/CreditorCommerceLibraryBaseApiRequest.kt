@@ -18,10 +18,10 @@ internal abstract class CreditorCommerceLibraryBaseApiRequest {
     }
 
     /**
-     * make API call oin given url and return result as a string in callback
+     * make API call on given url and return result as a string in callback
      * @param url: String API url
      * @param context: Android context required to make API call
-     * @return callbackListener Library callback return Success & failure response
+     * @return callbackListener Library callback returns Success & failure response
      */
     fun callAPI(
             url: String,

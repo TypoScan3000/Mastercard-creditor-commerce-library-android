@@ -13,7 +13,7 @@ internal object LibraryUtils {
 
     /**
      * Encode String to Base64
-     * @param dataString: String the need to encode to base64
+     * @param dataString: String that needs to be encoded to base64
      * @return String : Base64 encoded string
      */
     fun encodeStringToBase64(dataString: String): String {
@@ -29,7 +29,7 @@ internal object LibraryUtils {
 
     /**
      * Decode Base64 encoded string to String
-     * @param encodedString: String: String that need to decode to string
+     * @param encodedString: String: String that needs to be decoded to string
      * @return String : Base64 decoded string
      */
     fun decodeBase64ToString(encodedString: String): String {
@@ -44,7 +44,7 @@ internal object LibraryUtils {
     /**
      * This method parse the signed decoded Manifest data and convert it into DspListManifestDataResponseModel after data & signature validation
      * @param encodedPayloadData: String encoded payload data for dsp details
-     * @param callbackListener: LibraryCallbackListener return decoded payload data ir LibraryError
+     * @param callbackListener: LibraryCallbackListener return decoded payload data or LibraryError
      */
     fun parseSignedManifestPayloadData(
         encodedPayloadData: String,
